@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- Resume PDFs are sent base64 to a server function and parsed with `unpdf` (Workers-compatible; pypdf/Node libs don't run on workerd).
+- AI analysis uses `@lovable.dev/ai-gateway` Responses API with a strict json_schema so the UI gets typed score/skills/suggestions.
